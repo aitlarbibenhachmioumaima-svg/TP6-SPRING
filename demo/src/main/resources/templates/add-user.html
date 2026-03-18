@@ -1,0 +1,17 @@
+<!--suppress ALL -->
+<form th:action="@{/adduser}" th:object="${user}" method="post">
+
+    <label for="nom">Nom</label>
+    <input type="text" th:field="*{nom}" id="nom" placeholder="Nom" required>
+
+    <label for="email">Email</label>
+    <input type="email" th:field="*{email}" id="email" placeholder="Email" required>
+
+    <label for="telephone">Téléphone</label>
+    <input type="text" th:field="*{telephone}" id="telephone" placeholder="Téléphone">
+
+    <label for="age">Âge</label>
+    <input type="number" th:field="*{age}" id="age" placeholder="Âge">
+
+    <input type="submit" value="Ajouter">
+</form>
